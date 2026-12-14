@@ -136,7 +136,7 @@ python-dateutil==2.8.1
     #   alembic
     #   botocore
     #   freezegun
-python-dotenv==0.13.0
+python-dotenv==1.2.2
     # via -r requirements.in
 python-editor==1.0.4
     # via alembic
